@@ -3,7 +3,7 @@ Personal GitHub profile showcasing my data analytics projects, skills, and learn
 
 Hi, I’m Harsha Pujari! 👋
 
-Aspiring Data Analyst | Python | SQL | Power BI | Tableau
+Aspiring Data Analyst | Python | ML | SQL | Power BI | Tableau
 
 I’m an aspiring Data Analyst with a Civil Engineering background, passionate about transforming raw data into meaningful insights and business decisions.
 
