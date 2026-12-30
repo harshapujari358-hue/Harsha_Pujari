@@ -37,5 +37,6 @@ Key analysis areas:
 Seeking opportunities to grow as a Data Analyst and apply analytical skills to real-world business problems.
 
 📫 Let’s Connect
+https://www.linkedin.com/in/harsha-pujari-b40560365/
 
 Feel free to explore my repositories and projects. I’m always open to learning and collaborating!
