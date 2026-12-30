@@ -20,9 +20,6 @@ I’m an aspiring Data Analyst with a Civil Engineering background, passionate a
 Online Retail Sales Analysis
 [Online Retail Sales Analysis](https://github.com/harshapujari358-hue/online-retail-sales-analysis)
 
-Bengaluru Real Estate Market Analysis & House Price Prediction  
-GitHub: https://github.com/harshapujari21/Bengaluru-house-price-prediction
-
 An end-to-end data analytics project analysing online retail transactions, customer purchasing behaviour, and product performance.
 
 Tools used: Python, SQL, Power BI and Tableau.
